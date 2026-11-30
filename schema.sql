@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS vehicles (
+    id VARCHAR(10) PRIMARY KEY,
+    type VARCHAR(100) NOT NULL,
+    km INT NOT NULL CHECK (km > 0)
+);
